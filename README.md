@@ -8,6 +8,7 @@
   </a>
 
   <p>
+    <a href="https://dineshpatel.dpdns.org/"><img src="https://img.shields.io/badge/Portfolio-Website-16A085?style=for-the-badge" alt="Dinesh Patel portfolio" /></a>
     <a href="https://www.linkedin.com/in/dinesh-patel-35766b2aa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:dinesh.24jiaiml037@jietjodhpur.ac.in"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://leetcode.com/u/dinesh_patel08/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -19,7 +20,11 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me — Dinesh Patel
+
+I am a B.Tech Computer Science and Engineering (AI & ML) student at JIET, Jodhpur, India, building AI/ML applications, retrieval-augmented generation (RAG) systems, and full-stack web products with Python, TypeScript, Next.js, and FastAPI.
+
+**Official portfolio:** [dineshpatel.dpdns.org](https://dineshpatel.dpdns.org/) — projects, technical skills, experience, education, and resume.
 
 - 🎓 **B.Tech CSE (AI & ML)** student at JIET, Jodhpur — graduating in 2028.
 - 🤖 Interested in **Machine Learning, Generative AI, RAG systems, and full-stack development**.
@@ -58,6 +63,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**Policy Document RAG**](https://github.com/codingwithdinu/Groq-Powered-Policy-Document-Query-System) | Document question answering with retrieval-grounded responses. | LangChain, FAISS, FastAPI, Groq |
 | [**Fluxclip**](https://github.com/codingwithdinu/Fluxclip) | A media utility project focused on authorized video-processing workflows. | Next.js, worker service, Redis |
 | [**AI QA Agent / TestPilot AI**](https://github.com/codingwithdinu/ai-qa-agent) | Generates test cases and runs browser automation with failure evidence. | Playwright, Node.js, React, Prisma |
 | [**JIET Exam Prep**](https://github.com/codingwithdinu/JIET-EXAM-PREP) | A student-focused platform for organizing notes, important questions, and previous-year papers. | Next.js, React |
@@ -91,7 +97,7 @@
   **Explore my repositories and contribution activity:**
 
   <a href="https://github.com/codingwithdinu?tab=repositories">📁 All Repositories</a> &nbsp; • &nbsp;
-  <a href="https://github.com/codingwithdinu?tab=overview&from=2026-01-01&to=2026-12-31">📈 Contribution Activity</a>
+  <a href="https://github.com/codingwithdinu?tab=overview">📈 Contribution Activity</a>
 
   <br/>
 
@@ -106,6 +112,7 @@
 I'm always happy to connect with fellow developers, collaborate on meaningful projects, and learn from the community.
 
 <div align="center">
+  <a href="https://dineshpatel.dpdns.org/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/dinesh-patel-35766b2aa/">LinkedIn</a> •
   <a href="mailto:dinesh.24jiaiml037@jietjodhpur.ac.in">Email</a> •
   <a href="https://leetcode.com/u/dinesh_patel08/">LeetCode</a> •
